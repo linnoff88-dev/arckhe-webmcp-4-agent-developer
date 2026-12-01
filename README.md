@@ -1,8 +1,8 @@
 ï»¿# WebMCP Agent Developer ê¢â¬â FormaêÂ§êÂ£o 4
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -73,7 +73,7 @@ CêÂ³digo sob licenêÂ§a MIT. ConteêÂºdo educacional êÂ© ARCKH
 <!-- ARCKHÉ-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/249-formacao-webmcp-4-agent-developer/)
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/249-formacao-arckhe-webmcp-4-agent-developer/)
 - [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
 <!-- /ARCKHÉ-backlink:v1 -->
@@ -81,6 +81,6 @@ CêÂ³digo sob licenêÂ§a MIT. ConteêÂºdo educacional êÂ© ARCKH
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
