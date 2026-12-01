@@ -41,7 +41,7 @@ modulo-3-1#topico-1
 modulo-3-4#topico-6
 ```
 
-No GitHub Pages, os repositórios da organizaçêo sêo caminhos sob `https://linnoff88-dev.github.io/arckhe-webmcp-4-agent-developer`, portanto compartilham a origem e o `localStorage`. Em domínio distinto, use exportaçêo/importaçêo JSON. Um handoff assinado por backend fica reservado para a evoluçêo da plataforma; o estado completo nunca deve ser colocado na URL.
+No GitHub Pages, os repositórios da organizaçêo sêo caminhos sob `https://linnoff88-dev.github.io/arckhe-webmcp-4-agent-developer/arckhe-webmcp-4-agent-developer`, portanto compartilham a origem e o `localStorage`. Em domínio distinto, use exportaçêo/importaçêo JSON. Um handoff assinado por backend fica reservado para a evoluçêo da plataforma; o estado completo nunca deve ser colocado na URL.
 
 ## Próxima fase
 
